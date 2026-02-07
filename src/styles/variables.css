@@ -1,0 +1,61 @@
+:root {
+    /* Cyber Colors */
+    --cyber-primary: #00f0ff;
+    --cyber-secondary: #ff00e5;
+    --cyber-accent: #7b2dff;
+    --cyber-neon-green: #39ff14;
+    --cyber-orange: #ff6b35;
+
+    /* Light Theme Base */
+    --bg-primary: #f8f9fc;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #eef1f8;
+    --bg-hover: #e8ecf5;
+    --bg-elevated: #ffffff;
+
+    /* Text Colors */
+    --text-primary: #1a1a2e;
+    --text-secondary: #5a5a7a;
+    --text-muted: #8888a8;
+
+    /* Borders */
+    --border-color: rgba(0, 240, 255, 0.2);
+    --border-light: rgba(0, 240, 255, 0.1);
+
+    /* Cyber Gradients */
+    --gradient-cyber: linear-gradient(135deg, #00f0ff 0%, #7b2dff 50%, #ff00e5 100%);
+    --gradient-glow: linear-gradient(135deg, rgba(0, 240, 255, 0.1) 0%, rgba(123, 45, 255, 0.1) 100%);
+
+    /* Spacing */
+    --header-height: 56px;
+    --sidebar-width: 240px;
+    --sidebar-collapsed: 72px;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 240, 255, 0.1);
+    --shadow-md: 0 4px 20px rgba(0, 240, 255, 0.15);
+    --shadow-lg: 0 8px 32px rgba(123, 45, 255, 0.2);
+    --shadow-glow: 0 0 20px rgba(0, 240, 255, 0.4);
+    --shadow-glow-pink: 0 0 20px rgba(255, 0, 229, 0.3);
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 200ms ease;
+    --transition-slow: 300ms ease;
+
+    /* Typography */
+    --font-xs: 10px;
+    --font-sm: 12px;
+    --font-md: 14px;
+    --font-lg: 16px;
+    --font-xl: 18px;
+    --font-2xl: 20px;
+    --font-3xl: 24px;
+}
